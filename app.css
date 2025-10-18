@@ -1,0 +1,17 @@
+body{
+    background-color: #61A9FF;
+    font-family: 'Open-Sans', sans-serif;
+    justify-content: center;
+    align-items: center;
+}
+.panel.pricing-table{
+    display: flex;
+    max-width: 900;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px;
+    
+}
+.pricing-plan{
+    background-color: white;
+}
