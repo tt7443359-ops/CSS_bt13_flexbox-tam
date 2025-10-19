@@ -1,17 +1,56 @@
 body{
     background-color: #61A9FF;
+    margin: 0;
+    font-size: 25px;
+    min-height: 100vh;
+    display: flex;
     font-family: 'Open-Sans', sans-serif;
     justify-content: center;
     align-items: center;
 }
+h2{
+    color: #888888;
+}
+ul{
+    color: #0A73F9;
+}
 .panel.pricing-table{
+    background-color: #FFFF;
     display: flex;
-    max-width: 900;
-    padding: 30px;
+    padding: 250px 20px;
     border-radius: 15px;
     box-shadow: 0 5px 20px;
     
 }
 .pricing-plan{
-    background-color: white;
+    text-align: center;
 }
+.pricing-img {
+    max-width: 150px; 
+    margin-bottom: 25px;
+}
+.pricing-price {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #EB7D32;
+}
+.pricing-button{
+    display: inline-block;
+    padding: 10px 25px;
+    border: 2px solid #9DD1FF;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #348EFE;
+    transition: all 0.3s ease-in-out;
+}
+.pricing-button:hover{
+    background-color: #48AAFF;
+    color: #FDFEFF;
+    border-color: #48AAFF;
+    transform: translateY(20px);
+}
+
+
